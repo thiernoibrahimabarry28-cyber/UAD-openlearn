@@ -1,0 +1,87 @@
+/* UADB OpenLearn — style.css
+   Design : Moderne universitaire
+*/
+:root{
+  --primary:#003366;
+  --accent:#1e90ff;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --radius:12px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#0b1220;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+/* Header */
+header{
+  background:linear-gradient(90deg,var(--primary), #0b4a7a);
+  color:white;
+  padding:18px 28px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  justify-content:space-between;
+}
+header .brand{
+  display:flex;align-items:center;gap:14px
+}
+header h1{font-size:20px;margin:0;font-weight:700;letter-spacing:0.2px}
+.slogan{font-size:13px;opacity:0.95;margin:0}
+nav{display:flex;gap:16px}
+nav a{color:rgba(255,255,255,0.95);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:72px 20px;
+  background:linear-gradient(180deg, rgba(30,144,255,0.06), transparent 60%);
+}
+.hero h2{font-size:30px;margin:0 0 10px}
+.hero p{margin:0 0 18px;color:var(--muted)}
+.btn{
+  display:inline-block;padding:12px 20px;border-radius:10px;background:var(--primary);color:white;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(3,27,60,0.12)
+}
+.btn.secondary{background:transparent;color:var(--primary);border:2px solid rgba(0,0,0,0.06)}
+
+/* Sections */
+.section{max-width:1100px;margin:28px auto;padding:26px;border-radius:var(--radius);background:var(--card);box-shadow:0 6px 20px rgba(11,18,32,0.04)}
+.section h2{margin-top:0}
+
+/* Grid for filieres */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,#f8fbff,#ffffff);padding:18px;border-radius:12px;min-height:140px;box-shadow:0 4px 12px rgba(8,20,40,0.04);}
+.card h3{margin:0 0 8px;font-size:16px}
+.card ul{padding-left:18px;margin:6px 0 0;color:var(--muted)}
+.card li{margin:6px 0}
+
+/* Documents & list */
+.list .item{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px;background:#fbfdff;margin-bottom:10px}
+.list .item .meta{color:var(--muted);font-size:13px}
+.list .item .cta{font-weight:700;text-decoration:none}
+
+/* Footer */
+footer{padding:20px;text-align:center;color:#fff;background:linear-gradient(90deg,var(--primary),#0b4a7a);margin-top:30px}
+
+/* Responsive tweaks */
+@media (max-width:820px){
+  header{flex-direction:column;align-items:flex-start;gap:10px}
+  .slogan{font-size:12px}
+  .hero{padding:48px 16px}
+  .btn{width:100%;display:block}
+}
+
+/* Small UI helpers */
+.kicker{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:0.9px}
+.search{display:flex;gap:8px;align-items:center}
+input[type="search"]{padding:10px 12px;border-radius:10px;border:1px solid rgba(11,18,32,0.06);min-width:220px}
+
+/* Accessibility */
+a:focus{outline:3px solid rgba(30,144,255,0.15);outline-offset:3px}
